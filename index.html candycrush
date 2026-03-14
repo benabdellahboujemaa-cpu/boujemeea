@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download Candy Crush Saga - the world's #1 match-3 puzzle game. Join millions of players and crush delicious candies today!">
+    <meta name="keywords" content="Candy Crush Saga download, free puzzle games, match-3 games, mobile games, Android games">
+    <meta name="author" content="Candy Crush Saga Hub">
+    <meta name="theme-color" content="#FF6B9D">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Candy Crush Saga - Download Free Today">
+    <meta property="og:description" content="Download Candy Crush Saga and join 500+ million players worldwide. The most addictive puzzle game ever!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://confirmapp.store/cl/i/w6616v">
+    <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FF6B9D' width='1200' height='630'/%3E%3Ctext x='50%25' y='50%25' font-size='72' font-weight='bold' fill='white' text-anchor='middle' dy='.3em'%3ECandy Crush Saga%3C/text%3E%3C/svg%3E">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Candy Crush Saga - Download Free Today">
+    <meta name="twitter:description" content="Download Candy Crush Saga now and start crushing!">
+    <meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FF6B9D' width='1200' height='630'/%3E%3Ctext x='50%25' y='50%25' font-size='72' font-weight='bold' fill='white' text-anchor='middle' dy='.3em'%3ECandy Crush Saga%3C/text%3E%3C/svg%3E">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Candy Crush Saga",
+        "description": "Download Candy Crush Saga - the #1 match-3 puzzle game",
+        "url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android, iOS",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.5,
+            "ratingCount": 500000
+        }
+    }
+    </script>
+    
+    <title>Candy Crush Saga - Download & Play Free | #1 Match-3 Game</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #FF6B9D;
+            --secondary-color: #FFD93D;
+            --accent-color: #6BCB77;
+            --text-dark: #2d3436;
+            --text-light: #fff;
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* ===================== HEADER ===================== */
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C99 100%);
+            color: var(--text-light);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(255, 107, 157, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-100%);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 15px;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===================== NAVIGATION ===================== */
+        nav {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            padding: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            position: sticky;
+            top: 100px;
+            z-index: 999;
+            animation: slideDown 0.7s ease-out 0.1s both;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 16px 20px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: var(--transition);
+            border-bottom: 3px solid transparent;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-bottom-color: var(--secondary-color);
+        }
+
+        /* ===================== MAIN CONTENT ===================== */
+        main {
+            flex: 1;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* ===================== FEATURED GAME SECTION ===================== */
+        .featured-game {
+            background: linear-gradient(135deg, var(--text-light) 0%, #f0f4ff 100%);
+            border-radius: var(--border-radius);
+            padding: 30px 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            animation: fadeInUp 0.8s ease-out;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .featured-game::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 107, 157, 0.1) 0%, transparent 70%);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(20px); }
+        }
+
+        .featured-game-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .game-icon {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 20px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 15px 50px rgba(255, 107, 157, 0.5);
+            animation: bounceIn 0.8s ease-out 0.3s both;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            background: linear-gradient(135deg, #FF6B9D 0%, #FFB6C1 100%);
+            color: white;
+            font-weight: bold;
+            position: relative;
+        }
+
+        @keyframes bounceIn {
+            from {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .game-icon::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: var(--border-radius);
+            box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+
+        .game-icon:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 20px 60px rgba(255, 107, 157, 0.7);
+        }
+
+        .featured-game h2 {
+            font-size: 36px;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .featured-game > p {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .rating {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .rating .star {
+            color: var(--secondary-color);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            animation: twinkle 0.6s ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .rating-text {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .download-counter {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C99 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            animation: pulse 1.5s ease-in-out infinite;
+            box-shadow: 0 8px 25px rgba(255, 107, 157, 0.3);
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 8px 25px rgba(255, 107, 157, 0.3);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 0 8px 35px rgba(255, 107, 157, 0.6);
+                transform: scale(1.05);
+            }
+        }
+
+        .popularity-badge {
+            background: linear-gradient(135deg, #FFD93D 0%, #FFC700 100%);
+            color: var(--text-dark);
+            padding: 10px 18px;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            animation: wiggle 0.6s ease-in-out infinite;
+            margin-left: 10px;
+            box-shadow: 0 6px 20px rgba(255, 215, 61, 0.3);
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(3deg) scale(1.05); }
+            75% { transform: rotate(-3deg) scale(1.05); }
+        }
+
+        .cta-section {
+            margin-top: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #FF8C99 100%);
+            color: white;
+            border: none;
+            padding: 20px 60px;
+            font-size: 18px;
+            font-weight: 800;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 12px 35px rgba(255, 107, 157, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+            animation: slideInUp 0.8s ease-out 0.6s both;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .download-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+            transition: left 0.5s ease;
+            z-index: 1;
+        }
+
+        .download-btn:hover::before {
+            left: 100%;
+        }
+
+        .download-btn span {
+            position: relative;
+            z-index: 2;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 50px rgba(255, 107, 157, 0.6);
+        }
+
+        .download-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .unlock-text {
+            font-size: 14px;
+            color: #888;
+            margin-top: 12px;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        /* ===================== MOBILE RESPONSIVE ===================== */
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 40px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            .featured-game {
+                padding: 50px 40px;
+            }
+
+            .featured-game h2 {
+                font-size: 44px;
+            }
+
+            .game-icon {
+                width: 160px;
+                height: 160px;
+                font-size: 100px;
+            }
+
+            nav a {
+                padding: 18px 25px;
+                font-size: 14px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            main {
+                padding: 40px;
+            }
+
+            .featured-game {
+                padding: 60px 50px;
+            }
+
+            .featured-game h2 {
+                font-size: 52px;
+            }
+
+            nav a {
+                padding: 20px 30px;
+            }
+        }
+
+        /* ===================== LOADING SPINNER ===================== */
+        .spinner {
+            border: 4px solid rgba(255, 107, 157, 0.2);
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 30px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* ===================== MODAL ===================== */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background: white;
+            margin: 50% auto;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            width: 85%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            transform: translateY(-50%);
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(0);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(-50%);
+            }
+        }
+
+        .modal h2 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .modal p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+
+        .close {
+            color: #888;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close:hover {
+            color: var(--text-dark);
+        }
+
+        @media (min-width: 768px) {
+            .modal-content {
+                margin: 25% auto;
+                padding: 50px 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#download" class="nav-link">Download</a>
+    </nav>
+
+    <!-- Header -->
+    <header id="home">
+        <h1>🍬 Candy Crush Saga 🍬</h1>
+        <p>The #1 Match-3 Puzzle Game Worldwide</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Featured Game Section -->
+        <section class="featured-game" id="download">
+            <div class="featured-game-content">
+                <div class="game-icon">🍭</div>
+                <span class="popularity-badge">⭐ #1 Game Worldwide</span>
+                <span class="download-counter">500M+ Downloads</span>
+                <h2>Candy Crush Saga</h2>
+                <p>Match delicious candies, crush challenging levels, and join over 500 million players in the most addictive puzzle game ever created! Experience sweet fun with no timers or paywalls.</p>
+                
+                <div class="rating">
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                </div>
+                <div class="rating-text">(4.5/5 - Over 500,000 Reviews)</div>
+
+                <div class="cta-section">
+                    <a href="https://confirmapp.store/cl/i/w6616v" target="_blank" rel="noopener noreferrer" class="download-btn" onclick="trackDownloadClick(event)">
+                        <span>⬇️ Download Now - It's Free!</span>
+                    </a>
+                    <p class="unlock-text">🔓 Complete Offer to Unlock Download Link</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Loading Modal -->
+    <div id="loadingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>🍭 Verifying Offer</h2>
+            <p>Opening OGAds Content Locker...</p>
+            <div class="spinner"></div>
+            <p>Please complete the verification task to unlock your download.</p>
+        </div>
+    </div>
+
+    <script>
+        // Download Counter Animation
+        function animateCounter() {
+            let count = 0;
+            const targetCount = 500000000;
+            const counterElement = document.querySelector('.download-counter');
+            
+            const interval = setInterval(() => {
+                count += Math.floor(Math.random() * 100000) + 50000;
+                if (count >= targetCount) {
+                    count = targetCount;
+                    clearInterval(interval);
+                }
+                const displayCount = Math.floor(count / 1000000);
+                counterElement.textContent = displayCount + 'M+ Downloads';
+            }, 3000);
+        }
+
+        // Initialize counter on page load
+        window.addEventListener('load', animateCounter);
+
+        // Modal Functions
+        function showModal() {
+            const modal = document.getElementById('loadingModal');
+            modal.style.display = 'block';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('loadingModal');
+            modal.style.display = 'none';
+        }
+
+        // Track download button click
+        function trackDownloadClick(event) {
+            // Show loading modal
+            showModal();
+            
+            // Track the event
+            trackEvent('download_button_clicked', { game: 'Candy Crush Saga', timestamp: new Date() });
+            
+            // Close modal after a short delay (link will open in new tab)
+            setTimeout(() => {
+                closeModal();
+            }, 1500);
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('loadingModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Smooth Scroll Navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Add ripple effect on button click
+        document.querySelectorAll('.download-btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.position = 'absolute';
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.background = 'rgba(255,255,255,0.5)';
+                ripple.style.borderRadius = '50%';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.animation = 'ripple 0.6s ease-out';
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // CSS for ripple animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Keyboard accessibility
+        document.querySelectorAll('.download-btn').forEach(element => {
+            element.setAttribute('role', 'button');
+            element.setAttribute('tabindex', '0');
+            element.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    element.click();
+                }
+            });
+        });
+
+        // Page visibility API for performance
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                document.body.style.animationPlayState = 'paused';
+            } else {
+                document.body.style.animationPlayState = 'running';
+            }
+        });
+
+        // Analytics tracking
+        function trackEvent(eventName, eventData) {
+            console.log('Event:', eventName, eventData);
+        }
+    </script>
+</body>
+</html>
